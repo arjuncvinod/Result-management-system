@@ -56,6 +56,7 @@ else{
                 <?php
                 $sname=$_REQUEST['r'];
                 $sem=$_REQUEST['s'];
+                if($sem!="sem_1" && $sem!="sem_2"){ $sem="sem_1"; }
                 
                 // $_SESSION['sem']="sem_1";
                 // $sem="sem_1"
